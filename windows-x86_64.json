@@ -1,0 +1,7 @@
+{
+  "version": "0.2.9",
+  "notes": "- O Orbit Sync agora se atualiza sozinho: ele baixa a versão nova em segundo plano e avisa quando ela está pronta. Você escolhe a hora de instalar.\n- Se uma atualização não der certo, o app volta para a versão anterior, com os seus dados como estavam.\n- Depois de cada atualização, esta janela conta o que mudou.\n- Na primeira abertura, você já pode configurar o agente de IA, ou deixar para depois.\n- Se o login parar no navegador, um botão o abre de novo, sem esperar.\n- O acesso ao Orbit Sync passa a ser liberado por organização no Orbit.",
+  "pub_date": "2026-12-29T20:55:17Z",
+  "url": "https://github.com/midwestlabs/guara/releases/download/v0.2.9/windows-x86_64-0.2.9.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM1Z2L2dSVE1ScnJxT3dUeDZXOVA0Qk1WMG5GR21DZU5JT0dFLy85enZ6ajJKdW04NjBPZWhHcHA5cWsxUllDSkE1SXRTT1hhNDlROG1yVE5vWHc3RE00ZFAvcnBFT2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3NzAwCWZpbGU6d2luZG93cy14ODZfNjQtMC4yLjkuZXhlCXZlcnNpb246MC4yLjkKUzRwcUowaGlkRGRHNXdmeXg4OS9DZ2xDOHdsQlNoWnpTN05CY0hGdWxReTlTWDc3bzVBMlBuRW1DYmJkakFYVFRPZzlmZVJuSld6bVY5ZzI5Nkt4QUE9PQo="
+}
