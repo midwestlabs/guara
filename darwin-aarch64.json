@@ -1,0 +1,7 @@
+{
+  "version": "0.2.9",
+  "notes": "- O Orbit Sync agora se atualiza sozinho: ele baixa a versão nova em segundo plano e avisa quando ela está pronta. Você escolhe a hora de instalar.\n- Se uma atualização não der certo, o app volta para a versão anterior, com os seus dados como estavam.\n- Depois de cada atualização, esta janela conta o que mudou.\n- Na primeira abertura, você já pode configurar o agente de IA, ou deixar para depois.\n- Se o login parar no navegador, um botão o abre de novo, sem esperar.\n- O acesso ao Orbit Sync passa a ser liberado por organização no Orbit.",
+  "pub_date": "2026-12-29T20:57:13Z",
+  "url": "https://github.com/midwestlabs/guara/releases/download/v0.2.9/darwin-aarch64-0.2.9.app.tar.gz",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM1Z2L2dSVE1ScnVhdUo3cU4rUXg5ckdIOUFJY2ZPeE8xaWQvK044N25sTzllS0JsUWZ4S0Z5ZXJha0hXTUcrRlgycXUzNGNMelJCTG9SOStQanhLQnRwUzM2aFpXNlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3ODE3CWZpbGU6ZGFyd2luLWFhcmNoNjQtMC4yLjkuYXBwLnRhci5negl2ZXJzaW9uOjAuMi45CnZMTDZjYndnK3ZuZ0Z5NUlwQ2RJRXdwS2lHKzdMNEtCTjdydDUxNmhXYk1pejFHNDllNk9aeEgxZVpiYStwRzRzblpWRXVsTjFBMWcyRmxTa29YL0FRPT0K"
+}
