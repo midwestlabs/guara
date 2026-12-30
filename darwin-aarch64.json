@@ -1,7 +1,7 @@
 {
-  "version": "0.2.9",
-  "notes": "- O Orbit Sync agora se atualiza sozinho: ele baixa a versão nova em segundo plano e avisa quando ela está pronta. Você escolhe a hora de instalar.\n- Se uma atualização não der certo, o app volta para a versão anterior, com os seus dados como estavam.\n- Depois de cada atualização, esta janela conta o que mudou.\n- Na primeira abertura, você já pode configurar o agente de IA, ou deixar para depois.\n- Se o login parar no navegador, um botão o abre de novo, sem esperar.\n- O acesso ao Orbit Sync passa a ser liberado por organização no Orbit.",
-  "pub_date": "2026-12-29T20:57:13Z",
-  "url": "https://github.com/midwestlabs/guara/releases/download/v0.2.9/darwin-aarch64-0.2.9.app.tar.gz",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM1Z2L2dSVE1ScnVhdUo3cU4rUXg5ckdIOUFJY2ZPeE8xaWQvK044N25sTzllS0JsUWZ4S0Z5ZXJha0hXTUcrRlgycXUzNGNMelJCTG9SOStQanhLQnRwUzM2aFpXNlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc3ODE3CWZpbGU6ZGFyd2luLWFhcmNoNjQtMC4yLjkuYXBwLnRhci5negl2ZXJzaW9uOjAuMi45CnZMTDZjYndnK3ZuZ0Z5NUlwQ2RJRXdwS2lHKzdMNEtCTjdydDUxNmhXYk1pejFHNDllNk9aeEgxZVpiYStwRzRzblpWRXVsTjFBMWcyRmxTa29YL0FRPT0K"
+  "version": "0.2.12",
+  "notes": "- A prévia da conversão agora mostra os valores que ficariam negativos, com os lançamentos que os causam. Assim dá para corrigir antes de enviar ao Orbit.\n- O líder de uma equipe pode criar, agendar e acompanhar as tarefas do próprio time, e trazer os dados do ERP dos projetos dele.\n- Você pode comandar a equipe de analistas pelo seu próprio Claude, no computador ou no celular. A permissão fica em Ajustes, na parte do agente, e começa desligada.\n- Os analistas gastam menos do seu plano do Claude, principalmente nas revisões do líder.\n- A lista de organizações, no pé do menu, ganhou uma busca. Uma organização nova em que você entrar no Orbit aparece sem precisar reabrir o app.",
+  "pub_date": "2026-12-30T15:00:42Z",
+  "url": "https://github.com/midwestlabs/guara/releases/download/v0.2.12/darwin-aarch64-0.2.12.app.tar.gz",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRM1Z2L2dSVE1ScnVmanNzei8yRmRDUXhMdzRWRGowTXZMRTFUZlkra29WbUsxL2tqVkg4cGdEZ2wxaUFnV0xvL0NYdG1JbWIzSVNQVndQNCtCRFNjZ0IxaC9Xb3NhYlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyODEwCWZpbGU6ZGFyd2luLWFhcmNoNjQtMC4yLjEyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTIKVGJXV0VYNk82enNZU3kyUlUwODFKeXRieksvaE9GSzhXZlptMU9wdndmNXhaTGdYZWFrVlRkU2piaDBETTBleEsrUEpKdis1RE1Ud2t2Z3FsR1pBQUE9PQo="
 }
