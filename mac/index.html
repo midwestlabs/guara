@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Download</title>
+<style>
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f6f6f8; color: #1c1c28;
+  font: 16px/1.5 system-ui, sans-serif; text-align: center; }
+main { padding: 24px; max-width: 420px; }
+h1 { font-size: 20px; margin: 0 0 8px; }
+p { margin: 0; color: #5c5c6b; }
+a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<h1 id="said">Preparando o download…</h1>
+<p id="more"></p>
+<noscript><p>Ative o JavaScript do navegador para baixar.</p></noscript>
+</main>
+<script>
+// The newest one of this platform, by the file its installed copies ask: never edited at a release.
+const FROM = "https://github.com/midwestlabs/guara/releases/download/";
+const said = document.getElementById("said");
+const more = document.getElementById("more");
+fetch("../darwin-aarch64.json", { cache: "no-cache" })
+  .then((answer) => (answer.ok ? answer.json() : Promise.reject(answer.status)))
+  .then(({ url }) => {
+    const file = url.replace(/\.app\.tar\.gz$/, ".dmg");
+    if (!file.startsWith(FROM)) throw new Error("not a release");
+    const again = document.createElement("a");
+    again.href = file;
+    again.textContent = "Baixar de novo";
+    said.textContent = "O download começou";
+    more.replaceChildren("Se nada aconteceu, use este link: ", again, ".");
+    location.assign(file);
+  })
+  .catch(() => {
+    said.textContent = "O download não está disponível agora";
+    more.textContent = "Tente de novo em alguns minutos.";
+  });
+</script>
+</body>
+</html>
